@@ -1,4 +1,4 @@
-# 5-Case-Study
+# 5-Case-Studies
 Welcome to my IT Case Studies repository collection! This page contains links to my five case study projects.
 
 ## Case Study Projects
